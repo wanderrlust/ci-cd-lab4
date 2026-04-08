@@ -1,0 +1,11 @@
+name: Manual OS Info
+
+on:
+    workflow_dispatch:
+
+jobs:
+    print-os-info:
+        runs-on: ubuntu-latest
+        steps:
+            - name: Show OS Information
+              run: uname -v

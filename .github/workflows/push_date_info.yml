@@ -1,0 +1,11 @@
+name: Push Date Info
+
+on:
+    push:
+
+jobs:
+    print-date:
+        runs-on: ubuntu-latest
+        steps:
+            - name: Show Current Date
+              run: date
